@@ -166,6 +166,18 @@ footer .brand{font-family:"Cormorant Garamond",Georgia,serif;color:var(--paper)}
 
 /* v7: lighter walnut brown dark foundation */
 :root{--ink:#4B3626;--color-primary:#4B3626}
+
+/* v8 premium color fix: one warm temperature, warm mid-tones, gold discipline */
+:root{--color-accent:#C9A85E;--accent-text:#7A5C24;--muted:#6F5F4E;--surface:#FBF6EC;--border:#E7DAC3}
+.hero-media{box-shadow:0 30px 60px rgba(75,54,38,.18)}
+.hero-media img{filter:saturate(1.08) sepia(.12)}
+.chip{box-shadow:0 10px 24px rgba(75,54,38,.16)}
+.strip div,.menu-card,.why-card{box-shadow:0 14px 34px rgba(75,54,38,.09)}
+.menu-card:hover{box-shadow:0 24px 44px rgba(75,54,38,.15)}
+.story img{box-shadow:0 26px 52px rgba(75,54,38,.17)}
+.gallery img{box-shadow:0 18px 38px rgba(75,54,38,.14)}
+.btn{box-shadow:0 12px 26px rgba(201,168,94,.38)}
+.price,.strip b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -419,10 +431,10 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 
   /* settings: React Bits Aurora defaults, only colorStops changed to brass/gold */
   var S = {
-    stops: ['#F5F0E6', '#E3C98F', '#C6A56B'],
+    stops: ['#F5F0E6', '#E8CF9A', '#C9A85E'],
     amplitude: 1.1, blend: 0.5, speed: 0.45, height: 0.5, scale: 1,
     glow: 0.75, brightness: 1.15, layers: 1, flip: 0,
-    mouseInteraction: true, intro: true, opacity: 0.55, lightMode: true, paused: false
+    mouseInteraction: true, intro: true, opacity: 0.65, lightMode: true, paused: false
   };
 
   window.initAurora = function (canvas) {
