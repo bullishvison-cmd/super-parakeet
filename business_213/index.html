@@ -336,6 +336,15 @@ nav .btn{white-space:nowrap}
 .hero-full .btn-ghost{color:#fff;border-color:#fff;background:transparent}
 .hero-full .hero-note{color:rgba(255,255,255,.85);font-size:.9rem;margin:18px 0 0}
 @media(max-width:768px){.hero-full{min-height:480px}.hero-full .hero-inner{padding:40px 20px}}
+
+/* v31: balanced small info strip under big hero */
+.strip{grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.strip div{padding:18px 20px;min-height:auto;border-radius:18px;font-size:1rem;line-height:1.4;box-shadow:0 10px 24px rgba(75,54,38,.07);background:#FBF6EC;color:#3B2A1E;border-color:#E7DCC8}
+.strip b{font-size:.75rem;letter-spacing:.12em;margin-bottom:6px;color:#7A5C24}
+.strip div:nth-child(1),.strip div:nth-child(2){background:#FBF6EC;color:#3B2A1E;border-color:#E7DCC8}
+.strip div:nth-child(1) b,.strip div:nth-child(2) b{color:#7A5C24}
+@media(max-width:900px){.strip{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.strip{grid-template-columns:1fr}.strip div{padding:16px 18px}}
 </style>
 </head>
 <body>
