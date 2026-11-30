@@ -314,6 +314,17 @@ nav .btn{white-space:nowrap}
 .strip div:nth-child(1),.strip div:nth-child(2){background:#3B2A1E;color:#F5F0E6;border-color:#3B2A1E}
 .strip div:nth-child(1) b,.strip div:nth-child(2) b{color:#E8CF9A}
 @media(max-width:768px){.strip{grid-template-columns:1fr}.strip div{min-height:auto;padding:24px;font-size:1.2rem}.hero-text{padding:44px 20px 24px}}
+
+/* v29: complete first page layout */
+.hero-split{grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:36px;align-items:center;padding:56px max(40px,calc((100vw - 1200px)/2 + 40px)) 64px}
+.hero-text{align-items:flex-start;text-align:left;padding:0}
+.hero-text .lead{margin-left:0;margin-right:0}
+.hero-text .cta-row{justify-content:flex-start}
+.hero-text h1{font-size:clamp(3.2rem,6vw,5.2rem)}
+.hero-split .strip{grid-template-columns:1fr;gap:14px;margin:0}
+.hero-split .strip div{min-height:auto;padding:22px 24px;font-size:1.18rem}
+.hero-split .strip div:nth-child(1),.hero-split .strip div:nth-child(2){padding:26px 28px;font-size:1.3rem}
+@media(max-width:900px){.hero-split{grid-template-columns:1fr;padding:48px 20px 40px}.hero-text{align-items:center;text-align:center}.hero-text .cta-row{justify-content:center}.hero-split .strip{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -330,7 +341,6 @@ nav .btn{white-space:nowrap}
   <header class="hero hero-split" id="top">
   <div class="hero-text"><p class="eyebrow">St. Louis</p><h1>Favor and Flavors Bistro</h1><p class="lead">Southern favorites.</p><div class="cta-row"><a class="btn" href="tel:+13146955007">Call</a></div></div>
   
-</header>
 
   <div class="strip" aria-label="Good to know">
     <div><b>Now open</b>Grand opening November 12, 2026</div>
@@ -338,6 +348,8 @@ nav .btn{white-space:nowrap}
     <div><b>Breakfast</b>Wednesday–Friday, 8:00–11:00 AM</div>
     <div><b>Weekends</b>Saturday &amp; Sunday, 1:00–8:00 PM</div>
   </div>
+</header>
+
 
   <section id="menu">
     <p class="eyebrow">Featured dishes</p>
