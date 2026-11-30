@@ -186,6 +186,12 @@ a{color:var(--accent-text)}
 .cta-band .btn-ghost{color:#F5F0E6;border-color:#F5F0E6;box-shadow:none}
 footer a{color:#E8CF9A}
 td.closed{color:#E8CF9A}
+
+/* v10: stronger shop name + headline accent word */
+nav .brand{color:#3B2A1E;font-size:1.95rem}
+nav .links a{color:#3B2A1E;font-weight:700}
+h1 .accent-word{color:#8C651F}
+.hero h1{text-shadow:0 2px 20px rgba(245,240,230,.85)}
 </style>
 </head>
 <body>
@@ -215,7 +221,7 @@ td.closed{color:#E8CF9A}
       <span class="chip chip-a">Opened Nov 12, 2026</span><span class="chip chip-b">Southern Favorites</span><figcaption>Chicken and waffles — a Southern favorite at the bistro.</figcaption>
     </figure>
   </header>
-  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Good Food · Good Vibes · Great Times · </span><span>Good Food · Good Vibes · Great Times · </span><span>Good Food · Good Vibes · Great Times · </span><span>Good Food · Good Vibes · Great Times · </span></div></div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Chicken &amp; Waffles · Fried Catfish · Steak &amp; Potato · Signature Drinks · </span><span>Chicken &amp; Waffles · Fried Catfish · Steak &amp; Potato · Signature Drinks · </span><span>Chicken &amp; Waffles · Fried Catfish · Steak &amp; Potato · Signature Drinks · </span><span>Chicken &amp; Waffles · Fried Catfish · Steak &amp; Potato · Signature Drinks · </span></div></div>
 
   <div class="strip" aria-label="Good to know">
     <div><b>Now open</b>Grand opening November 12, 2026</div>
@@ -442,7 +448,7 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
     stops: ['#F5F0E6', '#E8CF9A', '#C9A85E'],
     amplitude: 1.1, blend: 0.5, speed: 0.45, height: 0.5, scale: 1,
     glow: 0.75, brightness: 1.15, layers: 1, flip: 0,
-    mouseInteraction: true, intro: true, opacity: 0.65, lightMode: true, paused: false
+    mouseInteraction: true, intro: true, opacity: 0.5, lightMode: true, paused: false
   };
 
   window.initAurora = function (canvas) {
